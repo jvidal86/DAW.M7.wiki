@@ -1,0 +1,1 @@
+# Funcions internes de PHP
