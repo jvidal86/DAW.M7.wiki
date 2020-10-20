@@ -12,6 +12,6 @@ On després de l'adreça web, iniciem amb un **?** una llista de paràmetres que
 echo "Hola ". $_GET["nombre"]
 
 ?>
-![](Captura de pantalla 2020-10-20 a las 14.35.34.png)
+![]()
 
 
