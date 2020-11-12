@@ -17,3 +17,7 @@ if ( !isset($_COOKIE['visites'])) {
 }
 ?>
 ```
+
+## Recursos
+
+* [w3schools](https://www.w3schools.com/php/php_cookies.asp)
