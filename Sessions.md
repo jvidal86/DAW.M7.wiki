@@ -11,6 +11,5 @@ if ( !isset($_SESSION['comptador'])) {
 }
 
 echo "Hola sessio ".$_SESSION['comptador'];
-echo "<br/> <a href ='sessio_us_basic2.php'> Següent </a>";
 ?>
 ```
