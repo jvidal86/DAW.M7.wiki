@@ -4,6 +4,7 @@ Welcome to the DAW.M7 wiki!
 * Bloc 1
   * Instal·lar editors
   * Introducció a PHP
+  * [Arrays](https://github.com/jvidal86/DAW.M7/wiki/Arrays)
   * Funcions integrades
 * Bloc 2
 
