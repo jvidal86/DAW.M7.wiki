@@ -1,0 +1,28 @@
+#Utilitzar Checkboxes i Arrays
+
+* Per agrupar checkboxes i crear un array (conjunt) utilitzar l'atribut name com `name="M01[]`
+
+```html
+<form action="ctr_checkboxes.php" method="POST">
+    <input type="checkbox" name="M01[]" value="M01-UF1" id="M01-UF1"/>
+    <label for="M01-UF1"> M01-UF1</label><br/>
+    <input type="checkbox" name="M01[]" value="M01-UF2" id="M01-UF2"/>
+    <label for="M01-UF2"> M01-UF2</label><br/>
+    <input type="checkbox" name="M02[]" value="M02-UF3" id="M01-UF3"/>
+    <label for="M01-UF3"> M02-UF3</label><br/>
+    <input type="checkbox" name="M02[]" value="M02-UF4" id="M01-UF4"/>
+    <label for="M01-UF4"> M02-UF4</label><br/>
+    <input type="checkbox" name="M02[]" value="M02-UF5" id="M01-UF5"/>
+    <label for="M01-UF5">M02-UF5</label><br/>
+
+    <input type="submit"/>
+</form>
+```
+
+El PHP que processarà l'acció, i que de moment només visualitzarà el contingut de `$_POST`.
+
+```php
+<?php
+print_r($_POST)
+?>
+```
