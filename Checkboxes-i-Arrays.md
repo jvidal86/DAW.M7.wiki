@@ -1,4 +1,6 @@
-#Utilitzar Checkboxes i Arrays
+# Utilitzar Checkboxes i Arrays
+
+Utilitzant el codi següent com a plantilla, el formulari enviara un array de arrays amb els checkboxes seleccionats.
 
 * Per agrupar checkboxes i crear un array (conjunt) utilitzar l'atribut name com `name="M01[]`
 
@@ -26,3 +28,6 @@ El PHP que processarà l'acció, i que de moment només visualitzarà el conting
 print_r($_POST)
 ?>
 ```
+
+Si executes el següent codi, observaràs que a la variable `$_POST` només hi ha els valors dels checkboxes que han estat seleccionats.
+
